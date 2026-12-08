@@ -172,5 +172,3 @@ for ii = 1:length(smooth_values)
     xlim([t(1), t(end)]);
 
 end
-
-linkaxes(findall(gcf, 'Type', 'axes'), 'x');
